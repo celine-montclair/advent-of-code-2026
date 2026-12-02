@@ -1,6 +1,10 @@
 
 # Advent of Code 2026
-
+[![Java CI](https://github.com/celine-montclair/advent-of-code-2026/actions/workflows/ci.yml/badge.svg)](https://github.com/celine-montclair/advent-of-code-2026/actions/workflows/ci.yml)
+![Java](https://img.shields.io/badge/Java-17-ED8B00)
+![Maven](https://img.shields.io/badge/Maven-Build-C71A36)
+![JUnit](https://img.shields.io/badge/JUnit-5-25A162)
+![Progress](https://img.shields.io/badge/Stars-2%2F24-yellow)
 A Java-based programming practice repository focused on
 algorithmic problem-solving, software quality, and
 continuous learning.
@@ -65,9 +69,3 @@ are not distributed in this repository.
 ## References
 
 - https://adventofcode.com/2026
-
-[![Java CI](https://github.com/celine-montclair/advent-of-code-2026/actions/workflows/ci.yml/badge.svg)](https://github.com/celine-montclair/advent-of-code-2026/actions/workflows/ci.yml)
-![Java](https://img.shields.io/badge/Java-17-ED8B00)
-![Maven](https://img.shields.io/badge/Maven-Build-C71A36)
-![JUnit](https://img.shields.io/badge/JUnit-5-25A162)
-![Progress](https://img.shields.io/badge/Stars-2%2F24-yellow)
