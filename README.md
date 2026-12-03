@@ -31,6 +31,7 @@ continuous learning.
 | Day | Challenge | Part 1 | Part 2 | Tests |
 |-----|-----------|--------|--------|-------|
 | 01 | Dusty Shed | Completed | Completed | 7/7 |
+| 02 | Fulminating Farmland | Completed | Completed | 18/18 |
 
 ## Architecture
 
@@ -48,6 +49,16 @@ maintainability and testability.
 
 Where n is the number of input elements and k is
 the number of distinct identifiers.
+
+### Day 02
+
+- Part 1: Modular arithmetic
+- Part 2: Greedy algorithm and frequency counting
+- Time complexity: O(n)
+- Auxiliary algorithm space: O(1)
+- Total space including input: O(n)
+
+Where n is the number of instructions.
 
 ## Running Tests
 
