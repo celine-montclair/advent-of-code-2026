@@ -4,7 +4,7 @@
 ![Java](https://img.shields.io/badge/Java-17-ED8B00)
 ![Maven](https://img.shields.io/badge/Maven-Build-C71A36)
 ![JUnit](https://img.shields.io/badge/JUnit-5-25A162)
-![Progress](https://img.shields.io/badge/Stars-2%2F24-yellow)
+![Progress](https://img.shields.io/badge/Stars-6%2F24-yellow)
 A Java-based programming practice repository focused on
 algorithmic problem-solving, software quality, and
 continuous learning.
@@ -32,6 +32,8 @@ continuous learning.
 |-----|-----------|--------|--------|-------|
 | 01 | Dusty Shed | Completed | Completed | 7/7 |
 | 02 | Fulminating Farmland | Completed | Completed | 18/18 |
+| 03 | Foggy Forest | Completed | Completed | 22/22 |
+
 
 ## Architecture
 
@@ -58,7 +60,24 @@ the number of distinct identifiers.
 - Auxiliary algorithm space: O(1)
 - Total space including input: O(n)
 
+
 Where n is the number of instructions.
+
+
+### Day 03
+
+- Part 1: Axis-aligned square detection
+- Part 2: Rotated square detection using vector geometry
+- Part 1 time complexity: O(RC + sum(t_i²))
+- Part 1 auxiliary space: O(R + C)
+- Part 2 time complexity: O(RC + T²)
+- Part 2 auxiliary space: O(R + T)
+
+Where:
+- R is the number of rows.
+- C is the number of columns.
+- T is the total number of trees.
+- t_i is the number of trees in row i.
 
 ## Running Tests
 
