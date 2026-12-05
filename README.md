@@ -4,7 +4,7 @@
 ![Java](https://img.shields.io/badge/Java-17-ED8B00)
 ![Maven](https://img.shields.io/badge/Maven-Build-C71A36)
 ![JUnit](https://img.shields.io/badge/JUnit-5-25A162)
-![Progress](https://img.shields.io/badge/Stars-6%2F24-yellow)
+![Progress](https://img.shields.io/badge/Stars-8%2F24-yellow)
 A Java-based programming practice repository focused on
 algorithmic problem-solving, software quality, and
 continuous learning.
@@ -26,6 +26,7 @@ continuous learning.
 - Incremental refactoring
 - Algorithm complexity analysis
 
+
 ## Progress
 
 | Day | Challenge | Part 1 | Part 2 | Tests |
@@ -33,6 +34,8 @@ continuous learning.
 | 01 | Dusty Shed | Completed | Completed | 7/7 |
 | 02 | Fulminating Farmland | Completed | Completed | 18/18 |
 | 03 | Foggy Forest | Completed | Completed | 22/22 |
+| 04 | Perilous Pier | Completed | Completed | 29/29 |
+
 
 
 ## Architecture
@@ -72,6 +75,25 @@ Where n is the number of instructions.
 - Part 1 auxiliary space: O(R + C)
 - Part 2 time complexity: O(RC + T²)
 - Part 2 auxiliary space: O(R + T)
+
+
+### Day 04
+
+- Part 1: Minimum period detection with wildcard constraints.
+- Part 2: Document concatenation and global periodicity detection.
+- Technique: Modular arithmetic and early conflict detection.
+- Part 1 time complexity: O(sum(n_i²))
+- Part 1 auxiliary space: O(max(n_i))
+- Part 2 time complexity: O(N²)
+- Part 2 auxiliary space: O(N)
+
+Where:
+- n_i is the length of barcode i.
+- N is the total length of the concatenated document.
+
+Both parts reuse the same period detection algorithm,
+avoiding duplicated logic and unnecessary allocations.
+
 
 Where:
 - R is the number of rows.
